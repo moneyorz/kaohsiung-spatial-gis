@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import { Flame, Layers } from 'lucide-react';
+import { Flame, Layers, Target } from 'lucide-react';
 import type { FeatureModuleId } from '../core/map/mapTypes';
 
 export interface FeatureDescriptor {
@@ -32,5 +32,13 @@ export const FEATURE_MODULES: FeatureDescriptor[] = [
     folder: 'src/features/heatmap/',
     icon: Flame,
     status: 'active',
+  },
+  {
+    id: 'buffer',
+    name: '環域分析',
+    shortDesc: '準備中...',
+    folder: 'src/features/buffer/',
+    icon: Target,
+    status: 'ready',
   },
 ];

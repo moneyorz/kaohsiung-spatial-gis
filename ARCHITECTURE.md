@@ -55,7 +55,8 @@
     │   └── utils/colorContrast.ts      # 數字格式化、漸層插值、WCAG 高對比邊界線運算
     └── features/                       # 【獨立功能模組區】
         ├── choropleth/                 # 面量圖獨立模組（純面量圖功能）
-        └── heatmap/                    # 熱力圖獨立模組（已建好骨架，待擴充細部規格）
+        ├── heatmap/                    # 熱力圖獨立模組（已建好骨架，待擴充細部規格）
+        └── buffer/                     # 環域分析獨立模組（準備中）
 ```
 
 ---
@@ -66,3 +67,4 @@
 | :--- | :--- | :--- | :--- | :--- |
 | `choropleth` | 面量圖 | `src/features/choropleth/` | `disabled`（放大不載入街道） | ✅ v1 完成 |
 | `heatmap` | 熱力圖 | `src/features/heatmap/` | `auto_on_zoom`（拉近載入街道） | ✅ v1 完成（KDE / Hexbin / Grid + 自動參數推薦） |
+| `buffer` | 環域分析 | `src/features/buffer/` | `auto_on_zoom`（規劃中） | 🚧 準備中 |

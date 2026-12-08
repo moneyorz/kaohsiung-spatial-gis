@@ -4,6 +4,7 @@ import type { FeatureModuleId, ThemeMode } from '../core/map/mapTypes';
 import { FEATURE_MODULES } from './featureRegistry';
 import { ChoroplethWorkspace } from '../features/choropleth/ChoroplethWorkspace';
 import { HeatmapWorkspace } from '../features/heatmap/HeatmapWorkspace';
+import { BufferWorkspace } from '../features/buffer/BufferWorkspace';
 
 export const AppShell: React.FC = () => {
   const [theme, setTheme] = useState<ThemeMode>('dark');
@@ -98,6 +99,7 @@ export const AppShell: React.FC = () => {
         {activeFeature === 'heatmap' && (
           <HeatmapWorkspace theme={theme} onChangeTheme={setTheme} />
         )}
+        {activeFeature === 'buffer' && <BufferWorkspace theme={theme} />}
       </div>
     </div>
   );

@@ -82,4 +82,4 @@ export interface PointLayerDataset {
   color: string;
 }
 
-export type FeatureModuleId = 'choropleth' | 'heatmap';
+export type FeatureModuleId = 'choropleth' | 'heatmap' | 'buffer';
